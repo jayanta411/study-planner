@@ -1,0 +1,214 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="800" fill="#f8fafc"/>
+  
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1e293b">
+    StudyPlanner - Full Stack Architecture
+  </text>
+  
+  <!-- Frontend Layer -->
+  <rect x="50" y="80" width="500" height="280" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="300" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#1e40af">
+    Frontend Layer
+  </text>
+  
+  <!-- React & Core -->
+  <rect x="70" y="120" width="140" height="80" rx="5" fill="#61dafb" stroke="#0ea5e9"/>
+  <text x="140" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">React 18</text>
+  <text x="140" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Hooks & Components</text>
+  <text x="140" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">TypeScript</text>
+  <text x="140" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Vite Build Tool</text>
+  
+  <!-- Routing & State -->
+  <rect x="220" y="120" width="140" height="80" rx="5" fill="#8b5cf6" stroke="#7c3aed"/>
+  <text x="290" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">State & Routing</text>
+  <text x="290" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Wouter (Routing)</text>
+  <text x="290" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">TanStack Query</text>
+  <text x="290" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">React Hook Form</text>
+  
+  <!-- UI Components -->
+  <rect x="370" y="120" width="140" height="80" rx="5" fill="#10b981" stroke="#059669"/>
+  <text x="440" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">UI Components</text>
+  <text x="440" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">shadcn/ui</text>
+  <text x="440" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Radix UI</text>
+  <text x="440" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Lucide Icons</text>
+  
+  <!-- Styling -->
+  <rect x="70" y="220" width="140" height="80" rx="5" fill="#06b6d4" stroke="#0891b2"/>
+  <text x="140" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Styling</text>
+  <text x="140" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Tailwind CSS</text>
+  <text x="140" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">PostCSS</text>
+  <text x="140" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Responsive Design</text>
+  
+  <!-- Validation & Utils -->
+  <rect x="220" y="220" width="140" height="80" rx="5" fill="#f59e0b" stroke="#d97706"/>
+  <text x="290" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Validation & Utils</text>
+  <text x="290" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Zod Schemas</text>
+  <text x="290" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">date-fns</text>
+  <text x="290" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Form Validation</text>
+  
+  <!-- Features -->
+  <rect x="370" y="220" width="140" height="80" rx="5" fill="#ec4899" stroke="#db2777"/>
+  <text x="440" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Features</text>
+  <text x="440" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Goal Management</text>
+  <text x="440" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Material Tracking</text>
+  <text x="440" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Study Plans</text>
+  
+  <!-- Backend Layer -->
+  <rect x="650" y="80" width="500" height="280" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="900" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#166534">
+    Backend Layer
+  </text>
+  
+  <!-- Node.js & Express -->
+  <rect x="670" y="120" width="140" height="80" rx="5" fill="#68cc40" stroke="#4ade80"/>
+  <text x="740" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Runtime</text>
+  <text x="740" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Node.js</text>
+  <text x="740" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Express.js</text>
+  <text x="740" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">TypeScript</text>
+  
+  <!-- API Layer -->
+  <rect x="820" y="120" width="140" height="80" rx="5" fill="#3b82f6" stroke="#2563eb"/>
+  <text x="890" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">API Layer</text>
+  <text x="890" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">RESTful API</text>
+  <text x="890" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Error Handling</text>
+  <text x="890" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Request Logging</text>
+  
+  <!-- Build Tools -->
+  <rect x="970" y="120" width="140" height="80" rx="5" fill="#9333ea" stroke="#7c3aed"/>
+  <text x="1040" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Build Tools</text>
+  <text x="1040" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">ESBuild</text>
+  <text x="1040" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Hot Reload</text>
+  <text x="1040" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Development</text>
+  
+  <!-- Storage Interface -->
+  <rect x="670" y="220" width="140" height="80" rx="5" fill="#f97316" stroke="#ea580c"/>
+  <text x="740" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Storage Interface</text>
+  <text x="740" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">IStorage Interface</text>
+  <text x="740" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">CRUD Operations</text>
+  <text x="740" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Type Safety</text>
+  
+  <!-- Validation -->
+  <rect x="820" y="220" width="140" height="80" rx="5" fill="#f59e0b" stroke="#d97706"/>
+  <text x="890" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Validation</text>
+  <text x="890" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Zod Schemas</text>
+  <text x="890" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Request Validation</text>
+  <text x="890" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Type Inference</text>
+  
+  <!-- Business Logic -->
+  <rect x="970" y="220" width="140" height="80" rx="5" fill="#6366f1" stroke="#4f46e5"/>
+  <text x="1040" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Business Logic</text>
+  <text x="1040" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Goals CRUD</text>
+  <text x="1040" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Materials CRUD</text>
+  <text x="1040" y="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Stats Generation</text>
+  
+  <!-- Shared Layer -->
+  <rect x="350" y="400" width="500" height="120" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="600" y="425" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#92400e">
+    Shared Layer
+  </text>
+  
+  <!-- Schema -->
+  <rect x="370" y="440" width="140" height="60" rx="5" fill="#fbbf24" stroke="#f59e0b"/>
+  <text x="440" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Schema</text>
+  <text x="440" y="475" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Drizzle Schema</text>
+  <text x="440" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Zod Validation</text>
+  
+  <!-- Types -->
+  <rect x="520" y="440" width="140" height="60" rx="5" fill="#fbbf24" stroke="#f59e0b"/>
+  <text x="590" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Types</text>
+  <text x="590" y="475" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">TypeScript Types</text>
+  <text x="590" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Insert/Select Types</text>
+  
+  <!-- Utils -->
+  <rect x="670" y="440" width="140" height="60" rx="5" fill="#fbbf24" stroke="#f59e0b"/>
+  <text x="740" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Utilities</text>
+  <text x="740" y="475" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Shared Functions</text>
+  <text x="740" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Constants</text>
+  
+  <!-- Data Layer -->
+  <rect x="350" y="560" width="500" height="180" rx="10" fill="#f3e8ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="600" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#6b21a8">
+    Data Layer
+  </text>
+  
+  <!-- Current Storage -->
+  <rect x="370" y="600" width="140" height="80" rx="5" fill="#a855f7" stroke="#9333ea"/>
+  <text x="440" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Current Storage</text>
+  <text x="440" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">In-Memory Storage</text>
+  <text x="440" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Fast Development</text>
+  <text x="440" y="665" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Easy Testing</text>
+  
+  <!-- Database Ready -->
+  <rect x="520" y="600" width="140" height="80" rx="5" fill="#6366f1" stroke="#4f46e5"/>
+  <text x="590" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Database Ready</text>
+  <text x="590" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Drizzle ORM</text>
+  <text x="590" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">PostgreSQL</text>
+  <text x="590" y="665" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Neon Database</text>
+  
+  <!-- Migration Tools -->
+  <rect x="670" y="600" width="140" height="80" rx="5" fill="#0891b2" stroke="#0e7490"/>
+  <text x="740" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Migration Tools</text>
+  <text x="740" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Drizzle Kit</text>
+  <text x="740" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Schema Migration</text>
+  <text x="740" y="665" text-anchor="middle" font-family="Arial, sans-serif" font-size="10">Data Introspection</text>
+  
+  <!-- Development Tools -->
+  <rect x="50" y="560" width="240" height="120" rx="10" fill="#e0f2fe" stroke="#0891b2" stroke-width="2"/>
+  <text x="170" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0c4a6e">
+    Development Tools
+  </text>
+  
+  <rect x="70" y="600" width="90" height="60" rx="5" fill="#0ea5e9" stroke="#0284c7"/>
+  <text x="115" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Hot Reload</text>
+  <text x="115" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">Vite HMR</text>
+  <text x="115" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">Fast Refresh</text>
+  
+  <rect x="170" y="600" width="90" height="60" rx="5" fill="#0ea5e9" stroke="#0284c7"/>
+  <text x="215" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Type Safety</text>
+  <text x="215" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">TypeScript</text>
+  <text x="215" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">End-to-End</text>
+  
+  <!-- Production Tools -->
+  <rect x="910" y="560" width="240" height="120" rx="10" fill="#fef7cd" stroke="#eab308" stroke-width="2"/>
+  <text x="1030" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#a16207">
+    Production Ready
+  </text>
+  
+  <rect x="930" y="600" width="90" height="60" rx="5" fill="#eab308" stroke="#ca8a04"/>
+  <text x="975" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Optimized</text>
+  <text x="975" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">Vite Build</text>
+  <text x="975" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">Tree Shaking</text>
+  
+  <rect x="1030" y="600" width="90" height="60" rx="5" fill="#eab308" stroke="#ca8a04"/>
+  <text x="1075" y="620" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Scalable</text>
+  <text x="1075" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">Modular</text>
+  <text x="1075" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="9">Database Ready</text>
+  
+  <!-- Arrows and Connections -->
+  <!-- Frontend to Backend -->
+  <path d="M550 220 L650 220" stroke="#374151" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <text x="600" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#374151">HTTP/REST API</text>
+  
+  <!-- Shared to Frontend -->
+  <path d="M450 400 L300 360" stroke="#374151" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Shared to Backend -->
+  <path d="M650 400 L900 360" stroke="#374151" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Backend to Data -->
+  <path d="M900 360 L600 560" stroke="#374151" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#374151"/>
+    </marker>
+  </defs>
+  
+  <!-- Architecture Type -->
+  <text x="600" y="770" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-style="italic" fill="#64748b">
+    Monorepo • Type-Safe • Component-Based • API-First • Database-Agnostic
+  </text>
+</svg>
